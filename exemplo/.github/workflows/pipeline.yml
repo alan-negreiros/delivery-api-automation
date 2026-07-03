@@ -20,7 +20,6 @@ jobs:
         uses: ajinabraham/njsscan-action@master
         with:
           args: '.'
-
   build:
     name: 1. Build
     runs-on: ubuntu-latest
